@@ -25,4 +25,16 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/vivekshukla3762-lang/leetcode_coding_practices/tree/master/0003-longest-substring-without-repeating-characters) |
+## Array
+|  |
+| ------- |
+| [0018-4sum](https://github.com/vivekshukla3762-lang/leetcode_coding_practices/tree/master/0018-4sum) |
+## Two Pointers
+|  |
+| ------- |
+| [0018-4sum](https://github.com/vivekshukla3762-lang/leetcode_coding_practices/tree/master/0018-4sum) |
+## Sorting
+|  |
+| ------- |
+| [0018-4sum](https://github.com/vivekshukla3762-lang/leetcode_coding_practices/tree/master/0018-4sum) |
 <!---LeetCode Topics End-->
